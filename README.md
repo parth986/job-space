@@ -2,7 +2,7 @@
 
 Project Title: Job Portal
 
-Developed by: Ankit Gupta
+Developed by: Partha Das and Ankit Gupta
 
 
 ## Overview
